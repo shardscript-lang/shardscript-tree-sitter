@@ -1,0 +1,29 @@
+{
+  "name": "tree-sitter-shardscript",
+  "version": "0.1.0",
+  "description": "ShardScript grammar for tree-sitter",
+  "main": "bindings/node",
+  "keywords": [
+    "parsing",
+    "tree-sitter",
+    "shardscript"
+  ],
+  "author": "Rikitav",
+  "license": "MIT",
+  "dependencies": {
+    "nan": "^2.20.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.14.0",
+    "tree-sitter-cli": "^0.27.2"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.shard",
+      "file-types": [
+        "shard"
+      ],
+      "injection-regex": "^(shard|shardscript)$"
+    }
+  ]
+}

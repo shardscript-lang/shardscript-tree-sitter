@@ -1,0 +1,32 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "shardscript",
+      "camelcase": "ShardScript",
+      "title": "ShardScript",
+      "scope": "source.shard",
+      "path": ".",
+      "file-types": [
+        "shard"
+      ],
+      "highlights": [
+        "queries/highlights.scm"
+      ],
+      "injection-regex": "^(shard|shardscript)$"
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "ShardScript grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Rikitav"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/Rikitav/shardscript-lsp"
+    }
+  }
+}
