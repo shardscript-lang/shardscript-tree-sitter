@@ -11,6 +11,7 @@
 
 ; Literals and built-in values
 (comment) @comment
+(shebang) @comment
 (string_literal) @string
 (char_literal) @string.special
 (number_literal) @number

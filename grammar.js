@@ -39,11 +39,17 @@ module.exports = grammar({
   ],
 
   rules: {
-    source_file: $ => repeat(choice(
-      $.using_directive,
-      $.namespace_declaration,
-      $._member_declaration,
-    )),
+    source_file: $ => seq(
+      optional($.shebang),
+      repeat(choice(
+        $.using_directive,
+        $.namespace_declaration,
+        $._member_declaration,
+      ))
+    ),
+
+    // Shebang line, only valid at the very start of the file (see source_file).
+    shebang: $ => token(seq('#!', /[^\r\n]*/)),
 
     comment: $ => token(choice(
       seq('//', /.*/),

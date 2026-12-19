@@ -3461,6 +3461,10 @@
           "named": true
         },
         {
+          "type": "shebang",
+          "named": true
+        },
+        {
           "type": "struct_declaration",
           "named": true
         },
@@ -4614,6 +4618,10 @@
   {
     "type": "set",
     "named": false
+  },
+  {
+    "type": "shebang",
+    "named": true
   },
   {
     "type": "static",
