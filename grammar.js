@@ -412,6 +412,15 @@ module.exports = grammar({
       optional(seq('else', field('alternative', choice($.block, $.if_statement))))
     )),
 
+    // Conditional expression: `if cond then a else b` (else is optional).
+    if_expression: $ => prec.right(seq(
+      'if',
+      field('condition', $._expression),
+      'then',
+      field('then', $._expression),
+      optional(seq('else', field('else', $._expression)))
+    )),
+
     while_statement: $ => seq(
       'while',
       field('condition', $._expression),
@@ -474,6 +483,7 @@ module.exports = grammar({
       $.range_expression,
       $.lambda_expression,
       $.default_expression,
+      $.if_expression,
       $.primary_expression
     ),
 

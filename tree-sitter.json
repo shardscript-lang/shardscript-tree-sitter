@@ -26,7 +26,7 @@
       }
     ],
     "links": {
-      "repository": "https://github.com/Rikitav/shardscript-lsp"
+      "repository": "https://github.com/shardscript-lang/shardscript-tree-sitter"
     }
   }
 }
